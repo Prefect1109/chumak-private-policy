@@ -23,13 +23,15 @@ ul{padding-left:20px}
 </head>
 <body><main>
 <header><div class="logo">ЧШ</div><h1>Privacy Policy</h1></header>
-<p class="muted">Chumak Trail (Чумацький шлях) · last updated 8 December 2026</p>
+<p class="muted">Chumak Trail (Чумацький шлях) · last updated 8 December 2026 (random games)</p>
 <div class="lang"><a href="#en">English</a><a href="#uk">Українська</a><a href="mailto:pomodoro.be.focused@gmail.com?subject=Chumak%20Trail">Contact</a></div>
 
 <section id="en">
 <p>Chumak Trail (“the app”) is an online board game for friends, developed by Bohdan Tkachuk. In short: there are no accounts, you play under a nickname of your choice, game rooms are deleted automatically, and nothing is sold.</p>
 <h2>Game rooms</h2>
 <p>To play together, the app connects to our game server (Cloudflare Workers and Durable Objects). A room holds only what the game needs: the room code, the nicknames players chose, a random seat key that lets you rejoin your seat, and the state of the game. A room is deleted automatically one hour after play stops, or 15 minutes after a game ends. Our server does not log your IP address or keep any history of games. Like any internet service, Cloudflare may process your IP address in short-term technical logs to deliver and protect the service; see the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>.</p>
+<h2>Random games</h2>
+<p>When you search for a random game, the app sends a random key created on your device (not linked to you, your Apple ID or the device itself) so that leaving a random game can pause your search for a while. The server stores only a one-way hash of that key, and only if you left a game; the record is deleted 30 days after the pause ends.</p>
 <h2>Notifications</h2>
 <p>If you allow notifications, the app can tell you when it is your turn. For that, your device’s push token is given only to the room you are playing in and is deleted together with the room. Notifications are delivered by Apple.</p>
 <h2>Data stored on your device</h2>
@@ -54,6 +56,8 @@ ul{padding-left:20px}
 <p>«Чумацький шлях» («застосунок») — онлайн настільна гра для друзів, розробник Богдан Ткачук. Коротко: акаунтів немає, ти граєш під будь-яким нікнеймом, кімнати видаляються самі, нічого не продається.</p>
 <h3>Ігрові кімнати</h3>
 <p>Щоб грати разом, застосунок підключається до нашого ігрового сервера (Cloudflare Workers і Durable Objects). У кімнаті є лише те, що потрібно для гри: код кімнати, обрані гравцями нікнейми, випадковий ключ місця, щоб повернутися на своє місце, і стан партії. Кімната видаляється автоматично через годину після того, як гра зупинилась, або через 15 хвилин після завершення партії. Наш сервер не записує IP-адреси й не зберігає історію ігор. Як і будь-який інтернет-сервіс, Cloudflare може обробляти IP-адресу в короткострокових технічних логах, щоб доставляти й захищати сервіс.</p>
+<h3>Випадкові ігри</h3>
+<p>Під час пошуку випадкової гри застосунок надсилає випадковий ключ, створений на твоєму пристрої (не повʼязаний ні з тобою, ні з Apple ID, ні з самим пристроєм), щоб вихід з випадкової гри міг тимчасово заблокувати пошук. Сервер зберігає лише незворотний хеш цього ключа і лише якщо ти покинув гру; запис видаляється через 30 днів після закінчення паузи.</p>
 <h3>Сповіщення</h3>
 <p>Якщо ти дозволиш сповіщення, застосунок повідомить, коли настане твій хід. Для цього push-токен пристрою передається лише в кімнату, де ти граєш, і видаляється разом із нею. Сповіщення доставляє Apple.</p>
 <h3>Дані на пристрої</h3>
